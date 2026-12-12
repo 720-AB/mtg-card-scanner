@@ -1,0 +1,8 @@
+opencv-python
+
+pytesseract
+
+requests
+
+numpy
+

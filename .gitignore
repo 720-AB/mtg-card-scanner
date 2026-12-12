@@ -1,0 +1,7 @@
+mtg_collection.json
+mtg_collection.csv
+*.tmp
+__pycache__/
+.venv/
+venv/
+.DS_Store
